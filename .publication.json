@@ -64,16 +64,16 @@
   "fileHashes": {
     ".github/CODEOWNERS": "b6186d483919a45be6dd29537a58adc1a5a34338ab74fcf6e9985506c18eb025",
     ".gitignore": "6c3f21e0d020c2a3887f176d7d69e0e6456e31888e053bf9dd5d1c5c78972aeb",
-    "CHANGELOG.md": "665186644d2aee3477339e2be9c09211d7bf0e51038f95827afb16b8cb5e7c97",
+    "CHANGELOG.md": "1302625af5d746c1b68c8950038128091839d11940060404e21ad12ab6d5e7b7",
     "CONTRIBUTING.md": "16cc37a206bc8ff87fd01913e4f94e45c254beb5b3b3602e791a8ee0014f87ae",
     "LICENSE": "130c075edb106634e90df2eb62cba8f7a3cb2c0e8ccec39cb168fc649684205d",
     "Package.swift": "3b7bfc449c804994a2673e7ea67c53f43b2a7a7de2f50b2478a1994ba82db3a6",
     "README.md": "b840f41f0db3c754e6534a9e3cf082461c20a757537dd59e6e257d4c379db839",
     "Sources/RudderIntegrationAppsFlyer/AppsFlyerAdapter.swift": "c6a7e729a3f9684f133f39a136bff64fe82f73fef80f3725794ed53fdab6c319",
     "Sources/RudderIntegrationAppsFlyer/AppsFlyerIntegration.swift": "8de3dbe3696bc654020973205cb916319f3f7c6137cbf6bafa94133b901d30ca",
-    "Sources/RudderIntegrationAppsFlyer/ObjCAppsFlyerIntegration.swift": "940ebf5739ceb2d6fdc6e9da1aacba8110972fefb31a68f2bb79206ccaf0a0f2",
-    "Sources/RudderIntegrationAppsFlyer/Version.swift": "dd1d1375edd6b88282988e1905d950e092053e297e4c10e62d73593add3c6209",
-    "VERSION": "e1d49c569ae09b2ede16e2d83820a3809b35eb6c44c13ba9b5330598d6b8f43c"
+    "Sources/RudderIntegrationAppsFlyer/ObjCAppsFlyerIntegration.swift": "fb5f6f5b721ecb6cc12ff51e569f3ecd5f682b9e419ddbf434dfd37b5cfe0545",
+    "Sources/RudderIntegrationAppsFlyer/Version.swift": "f6733188df68a9480e2f29c0eaed6a8575dbbdc6052b6c1741fe8313f86f42b4",
+    "VERSION": "cd6321af37482f49efc326524a9fcd7fc86902a48da8d4bbd3dc718d290c3fea"
   },
   "package": "appsflyer",
   "policies": {
@@ -83,11 +83,11 @@
     }
   },
   "schemaVersion": 1,
-  "sourceCommit": "837ab007a009d41d4ee7987fd69a342aaa4edb4d",
+  "sourceCommit": "d1d761b12f44ee1ca26b9bee2d0b7607daeef68e",
   "sourceRepository": "rudderlabs/rudder-monorepo-swift",
   "targetClosure": [
     "RudderStackAnalytics",
     "RudderIntegrationAppsFlyer"
   ],
-  "version": "4.0.0"
+  "version": "4.0.1"
 }
